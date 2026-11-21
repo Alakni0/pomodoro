@@ -11,6 +11,7 @@ body {
     align-items: center;
     min-height: 100vh;
     background-color: #C37046FF;
+    transition: background-color 0.4s ease;
 }
 /*settings panel*/
 #button-settings {
@@ -258,4 +259,39 @@ body {
 
 .button-group button:active {
     background-color: #CEB191;
+}
+
+/*theme selector*/
+.settings-divider {
+    border: none;
+    border-top: 1px solid #d8c3ab;
+    margin: 18px 0 12px 0;
+}
+
+.theme-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.theme-btn {
+    padding: 8px 10px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background-color: #EAD6C0;
+    color: #5C3A21;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+}
+
+.theme-btn:hover {
+    background-color: #DCC3A7;
+}
+
+.theme-btn.active {
+    border-color: #5C3A21;
+    background-color: #fff;
 }

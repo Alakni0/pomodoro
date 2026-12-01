@@ -63,8 +63,9 @@ function addTask() {
     li.addEventListener('dragend', () => {
         li.classList.remove('dragging');
     });
+}
 
-    todoList.addEventListener('dragover', (e) => {
+todoList.addEventListener('dragover', (e) => {
     e.preventDefault();
 
     const afterElement = getDragAfterElement(todoList, e.clientY);
@@ -89,5 +90,4 @@ function getDragAfterElement(container, y) {
             return closest;
         }
     }, { offset: Number.NEGATIVE_INFINITY }).element;
-}
 }

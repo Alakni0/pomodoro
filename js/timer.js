@@ -18,9 +18,9 @@ const timerConfig = {
 
 function formatTime(time) {
     let minute = Math.floor(time / 60)
-    let secund = time % 60
-    secund = String(secund).padStart(2,"0")
-    return `${minute}:${secund}`
+    let second = time % 60
+    second = String(second).padStart(2,"0")
+    return `${minute}:${second}`
 }
 
 function getModeTime() {

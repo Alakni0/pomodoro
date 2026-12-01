@@ -3,7 +3,7 @@ const modeDisplay = document.getElementById('mode-display')
 const toggleButton = document.getElementById('button-toggle')
 const endButton = document.getElementById(`button-end`)
 
-const SettingsButton = document.getElementById('button-settings');
+const settingsButton = document.getElementById('button-settings');
 const settingsPanel = document.getElementById('settings-panel');
 const closeSettingsButton = document.getElementById('button-close-settings');
 const saveSettingsButton = document.getElementById('button-save-settings');
@@ -11,7 +11,7 @@ const workInput = document.getElementById('work-input');
 const breakInput = document.getElementById('break-input');
 const longBreakInput = document.getElementById('long-break-input');
 
-SettingsButton.addEventListener('click', () => {
+settingsButton.addEventListener('click', () => {
     settingsPanel.classList.toggle('show');
 });
 
@@ -86,6 +86,9 @@ function updateTimerSettings(workTime, shortBreakTime, longBreakTime) {
 
     if (timerConfig.isRunning) {
         timerConfig.expectedEndTime = Date.now() + (timerConfig.timeLeft * 1000);
+    }
+    else {
+        timerConfig.isPaused = false;
     }
 
     updateTime();

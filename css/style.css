@@ -295,3 +295,7 @@ body {
     border-color: #5C3A21;
     background-color: #fff;
 }
+
+#button-settings, #button-todo {
+    filter: drop-shadow(0 0 4px rgba(245, 230, 211, 0.6));
+}

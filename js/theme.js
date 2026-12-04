@@ -12,11 +12,19 @@ const themes = {
     },
     night: {
         image: 'assets/night.png',
-        bgColor: '#40475CFF'
+        bgColor: '#37455e'
     },
     cat: {
-        image: 'assets/autumn.png',
-        bgColor: '#8C7A6B'
+        image: 'assets/cat.png',
+        bgColor: '#B89F8D'
+    },
+    winter: {
+        image: 'assets/winter.png',
+        bgColor: '#728d9e'
+    },
+    cafe: {
+        image: 'assets/cafe.png',
+        bgColor: '#614539'
     }
 };
 
